@@ -28,8 +28,8 @@ Deze opdracht is done als:
 
 **(extra credits!)**
 
-** Je hebt interactie experimenten voor alle twintig elementen geïmplementeerd;**
- **Je hebt ingewikkelde device-orientation events geïmplementeerd;**
+* Je hebt interactie experimenten voor alle twintig elementen geïmplementeerd;
+* Je hebt ingewikkelde device-orientation events geïmplementeerd;
 
 **(eeuwige roem)**
 
