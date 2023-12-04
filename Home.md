@@ -20,16 +20,18 @@ In deze opdracht experimenteer je met verschillende user interface events en gaa
 
 Deze opdracht is done als:
 
- Je hebt minstens tien interactie experimenten in code geïmplementeerd;
- Alle schetsen voor interacties zijn opgenomen in je wiki;
- Bij elke schets staat een korte beschrijving van de interactie;
- Bij elke schets staat een korte uitleg hoe je code werkt;
- Je werk is te bekijken via GitHub pages;
-(extra credits!)
+* Je hebt minstens tien interactie experimenten in code geïmplementeerd;
+* Alle schetsen voor interacties zijn opgenomen in je wiki;
+* Bij elke schets staat een korte beschrijving van de interactie;
+* Bij elke schets staat een korte uitleg hoe je code werkt;
+* Je werk is te bekijken via GitHub pages;
 
- Je hebt interactie experimenten voor alle twintig elementen geïmplementeerd;
- Je hebt ingewikkelde device-orientation events geïmplementeerd;
-(eeuwige roem)
+**(extra credits!)**
 
- Je hebt een shake interactie geïmplementeerd waarmee alle elementen in het scherm naar beneden vallen;
- De shake interactie werkt in zowel landscape als portrait oriëntatie.
+** Je hebt interactie experimenten voor alle twintig elementen geïmplementeerd;**
+ **Je hebt ingewikkelde device-orientation events geïmplementeerd;**
+
+**(eeuwige roem)**
+
+*  Je hebt een shake interactie geïmplementeerd waarmee alle elementen in het scherm naar beneden vallen;
+*  De shake interactie werkt in zowel landscape als portrait oriëntatie.
