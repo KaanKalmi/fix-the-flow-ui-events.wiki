@@ -20,7 +20,7 @@ In deze opdracht experimenteer je met verschillende user interface events en gaa
 
 Deze opdracht is done als:
 
-* Je hebt minstens tien interactie experimenten in code geïmplementeerd;
+* ~~Je hebt minstens tien interactie experimenten in code geïmplementeerd;~~
 * Alle schetsen voor interacties zijn opgenomen in je wiki;
 * Bij elke schets staat een korte beschrijving van de interactie;
 * Bij elke schets staat een korte uitleg hoe je code werkt;
