@@ -6,9 +6,6 @@ Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én
 
 Deze deeltaak hoort bij sprint 5 Fix the Flow. Dit is een deeltaak die je individueel uitvoert en waarmee je een checkpoint bij je docent haalt.
 
-In het college S05W2-01-User-Interface-Events wordt deze opdracht uitgelegd.
-
-
 ## Doel van deze opdracht
 
 Op websites zijn veel verschillende vormen van interactie met gebruikers mogelijk. Deze worden UI Events genoemd en logischerwijs heet de verzameling van al die vormen van interactie de UI Events API. Als frontender wordt je geacht deze API te beheersen. 
@@ -28,7 +25,7 @@ Deze opdracht is done als:
 
 **(extra credits!)**
 
-* Je hebt interactie experimenten voor alle twintig elementen geïmplementeerd;
+* ~~Je hebt interactie experimenten voor alle twintig elementen geïmplementeerd;~~
 * Je hebt ingewikkelde device-orientation events geïmplementeerd;
 
 **(eeuwige roem)**
