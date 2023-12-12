@@ -1,4 +1,4 @@
-## Aanpak
+### Aanpak
 * ~~Open jouw repository via de directe link;~~
 * ~~Check of alles werkt;~~
 * ~~Vergelijk jouw implementatie even met een klasgenoot;~~
