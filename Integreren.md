@@ -1,7 +1,7 @@
 ### Aanpak
 * ~~Voer in GitHub Desktop een commit message in, gebruik de naam van de interactie die je zojuist geïmplementeerd hebt;~~
 * ~~Verstuur de commit naar GitHub door te pushen;~~
-* Beschrijf in de wiki hoe je het implementeren van deze interactie hebt aangepakt. 
+* ~~Beschrijf in de wiki hoe je het implementeren van deze interactie hebt aangepakt.~~
 * ~~Beschrijf ook wat er heel goed ging en wat lastig was;~~
 
 ### Hoe ik het implementeren heb aangepakt
